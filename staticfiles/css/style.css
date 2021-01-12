@@ -565,7 +565,7 @@ body {
 --------------------------------*/
 
 .section-header h4 {
-    font-size: 20px;
+    font-size: 30px;
     color: #124c8a;
     text-align: center;
     font-weight: 500;
@@ -573,7 +573,7 @@ body {
 }
 
 .section-header h6 {
-    font-size: 15px;
+    font-size: 22px;
     color: #124c8a;
     text-align: center;
     font-weight: 500;
@@ -589,7 +589,7 @@ body {
 
 @media (max-width: 768px) {
     .section-header h4 {
-        font-size: 15px;
+        font-size: 20px;
         color: #124c8a;
         text-align: center;
         font-weight: 500;
@@ -602,7 +602,7 @@ body {
         width: 50%;
     }
     .section-header h6 {
-        font-size: 15px;
+        font-size: 17px;
         color: #124c8a;
         text-align: center;
         font-weight: 500;
